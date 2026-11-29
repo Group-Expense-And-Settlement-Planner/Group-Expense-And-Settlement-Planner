@@ -1,0 +1,27 @@
+
+EXPENSE REPORT
+Total spend : Rs 16,445.00
+Expenses    : 1
+Payments    : 1
+
+SPENDING BY CATEGORY
+  Food      Rs      0.00
+  Travel    Rs 16,445.00
+  Stay      Rs      0.00
+  Other     Rs      0.00
+
+Member            Paid      Owed   Net now
+──────────────────────────────────────────
+Abhigyan          0.00      0.009999999999.00
+Anurag            0.00  16445.00-10000016444.00
+Prashu            0.00      0.00      0.00
+Ayan          16445.00      0.00  16445.00
+──────────────────────────────────────────
+Net now includes payments already made.
+
+PAYMENTS MADE
+  Abhigyan ──▶ Anurag   Rs 9999999999.00
+
+STILL TO SETTLE
+  1. Anurag ──▶ Abhigyan   Rs 9999999999.00
+  2. Anurag ──▶ Ayan   Rs 16445.00
